@@ -1,0 +1,62 @@
+# list
+
+spices:
+  - ginger
+  - cloves
+  - black_pepper
+  - true
+  - 300
+
+# old format of list:
+# spices: [lemon, ginger, cloves, false, 200]
+
+# Nested list
+chai_categories:
+  - name: Traditional
+    varities:
+      - Masala Chai
+      - Ginger Chai
+      - Cardmon Chai
+  - name: Modern
+    varities:
+      - Vanilla Chai
+      - Chocolate Chai
+      - Lemon Chai
+
+masala_chai:
+  ingredients:
+    tea: black_tea
+    liquid:
+      water: 200ml
+      milk: 100ml
+    spices:
+      ginger: 1_inch
+      cinnamon: 1_stick
+  preparation:
+    method: simmer
+    duration: 5mins
+
+# Lists of Dictionary / Dicts of List
+chai_menu:
+  - name: Masala Chai
+    price: 30
+    size: regular
+
+  - name: Ginger Chai
+    price: 30
+    size: regular
+
+
+# Using Alias
+default_chai_base: &default_base
+  tea: black_tea
+  water: 200ml
+  brewing_time: 5
+
+morning_chai:
+  <<: *default_base
+  milk: 100ml
+
+evening_chai:
+  <<: *default_base
+  milk: 200ml

@@ -1,0 +1,10 @@
+# !!srt forcly change the type to String
+zip_code: !!str 12345
+
+# !!int forcly change the type to Integer
+count: !!int "12345"
+
+unique_spicies: !!set
+  ? cardamon
+  ? ginger
+  ? cloves

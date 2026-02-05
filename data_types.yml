@@ -1,0 +1,44 @@
+chai_type: masala_chai
+temperature: hot
+servings: 2
+brewing_time: 5
+
+chai_recipe:
+  base: black_tea
+  milk: whole_milk
+
+# don't use two spaces
+chai_recipe_two:
+    base: black_tea
+    milk: whole_milk
+
+# String Data types
+chai_name: Masala Chai
+description: "Chai with lemon"
+tagline: "The best chai in swabi"
+
+brewing_instruction: |
+  boil water
+  add tea leaves
+  add milk
+# OR
+brewing_instruction_two: >
+  boil water
+  add tea leaves
+  add milk
+
+# Number Data types
+cups_per_day: 3
+cups_per_day_hexadecimal: 0xFF22FF
+
+# Boolean
+is_hot: true
+add_sugar: yes
+add_salt: no
+
+# Null
+sweetner: null
+# OR
+alternative_milk: ~
+
+morning_brew: 2026-02-02
